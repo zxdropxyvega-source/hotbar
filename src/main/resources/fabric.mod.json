@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "id": "autototemhotbar",
+  "id": "sixsemen",
   "version": "${version}",
   "name": " 67 67 67",
   "description": " 67 67 67 67 .",
@@ -10,9 +10,9 @@
       "com.ejemplo.autototemhotbar.AutoTotemHotbarMod"
     ]
   },
-  "depends": {
+    "depends": {
     "fabricloader": ">=0.16.0",
     "minecraft": "~1.21",
     "fabric-api": "*"
+   }
   }
-}
